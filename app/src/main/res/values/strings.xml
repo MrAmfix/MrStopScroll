@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">MrStopScroll</string>
+    <string name="intro">Общий лимит для YouTube Shorts, Instagram Reels, TikTok и видеоленты X.</string>
+    <string name="permission_title">Специальные возможности</string>
+    <string name="permission_missing">Без этого разрешения MrStopScroll не работает. Откройте специальные возможности Android и включите службу MrStopScroll.</string>
+    <string name="limit_active">Лимит активен</string>
+    <string name="permission_button">Открыть настройки Android</string>
+    <string name="permission_unavailable">Откройте «Специальные возможности» в настройках телефона.</string>
+    <string name="accessibility_description">MrStopScroll распознаёт видеоленты на экране и закрывает к ним доступ после исчерпания лимита. Данные об экране обрабатываются на телефоне.</string>
+    <string name="limit_settings">Лимит просмотра</string>
+    <string name="hourly">Каждый час</string>
+    <string name="daily">Каждый день</string>
+    <string name="hourly_reset">Сброс в начале каждого часа по времени телефона.</string>
+    <string name="daily_reset">Сброс в 00:00 по времени телефона.</string>
+    <string name="minutes">Лимит: %1$d мин</string>
+    <string name="remaining">Осталось %1$d:%2$02d</string>
+    <string name="paused">Блокировка и учёт времени на паузе.</string>
+    <string name="pause">Поставить на паузу</string>
+    <string name="resume">Возобновить блокировку</string>
+    <string name="challenge_intro">Решите три примера, чтобы поставить блокировку на паузу.</string>
+    <string name="challenge_expression">%1$d + %2$d + %3$d</string>
+    <string name="challenge_wrong">Проверьте ответ</string>
+    <string name="challenge_submit">Включить паузу</string>
+    <string name="limit_reached">Лимит исчерпан</string>
+    <string name="blocked_feed">%1$s снова станет доступен после сброса лимита.</string>
+    <string name="leave_feed">Выйти из видеоленты</string>
+</resources>

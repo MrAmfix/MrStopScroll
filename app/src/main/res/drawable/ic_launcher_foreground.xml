@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Phone and screen -->
+    <path android:fillColor="#F7F2FF"
+        android:pathData="M42,25H62Q70,25 70,33V74Q70,82 62,82H42Q34,82 34,74V33Q34,25 42,25Z" />
+    <path android:fillColor="#241D3B"
+        android:pathData="M42,29H62Q66,29 66,33V74Q66,78 62,78H42Q38,78 38,74V33Q38,29 42,29Z" />
+    <path android:fillColor="#A49ABA"
+        android:pathData="M49,33H55Q56,33 56,34Q56,35 55,35H49Q48,35 48,34Q48,33 49,33Z" />
+    <!-- YouTube play symbol -->
+    <path android:fillColor="#FF243B"
+        android:pathData="M45,42H59Q64,42 64,47V54Q64,59 59,59H45Q40,59 40,54V47Q40,42 45,42Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M49,46L57,50.5L49,55Z" />
+    <!-- Lock shackle, body, and keyhole -->
+    <path android:fillColor="#00000000" android:strokeColor="#19152D" android:strokeWidth="7"
+        android:pathData="M59.5,68V64A6,6 0,0 1,71.5 64V68" />
+    <path android:fillColor="#00000000" android:strokeColor="#FFC45C" android:strokeWidth="3.5"
+        android:pathData="M59.5,68V64A6,6 0,0 1,71.5 64V68" />
+    <path android:fillColor="#FFC45C" android:strokeColor="#19152D" android:strokeWidth="2.5"
+        android:pathData="M58,66H73Q77,66 77,70V76Q77,80 73,80H58Q54,80 54,76V70Q54,66 58,66Z" />
+    <path android:fillColor="#443020"
+        android:pathData="M65.5,69.5a2.3,2.3 0,0 1,1 4.37v1.63a1,1 0,0 1,-2 0v-1.63a2.3,2.3 0,0 1,1 -4.37Z" />
+</vector>
